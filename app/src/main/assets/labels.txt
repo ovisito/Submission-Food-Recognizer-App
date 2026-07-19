@@ -1,0 +1,259 @@
+pizza
+burger
+sushi
+ramen
+spaghetti
+salad
+chicken rice
+nasi goreng
+sate
+bakso
+rendang
+gado-gado
+fried chicken
+apple pie
+ice cream
+omelette
+sandwich
+soup
+taco
+kebab
+fried rice
+steak
+curry
+donut
+hot dog
+lasagna
+pancake
+waffle
+cheesecake
+dim sum
+dumplings
+noodles
+spring rolls
+satay
+tiramisu
+macaroni
+fish and chips
+mashed potato
+garlic bread
+french fries
+tacos
+burrito
+quesadilla
+nachos
+paella
+risotto
+croissant
+baguette
+muffin
+cupcake
+brownie
+cookie
+popcorn
+chips
+onion rings
+fried bananas
+nasi uduk
+soto ayam
+rendang sapi
+sate ayam
+siomay
+pempek
+martabak
+gulai
+rawon
+tahu sumedang
+tempe goreng
+sambal terasi
+klepon
+cendol
+colenak
+wingko babat
+lumpia Semarang
+bakpia
+gudeg
+rujak
+asinan
+gado gado
+lotek
+ketoprak
+lontong sayur
+bubur ayam
+mie ayam
+nasi padang
+nasi liwet
+nasi tumpeng
+nasi kuning
+lontong balap
+tahu tek
+tahu campur
+rujak cingur
+sate padang
+sate lilit
+ayam betutu
+lawar
+babi guling
+ayam goreng
+bebek goreng
+pepes ikan
+gulai kepala ikan
+ikan bakar
+cumi goreng tepung
+udang saus padang
+sayur asem
+cah kangkung
+oseng tempe
+tumis buncis
+sop buntut
+sop iga
+soto betawi
+soto lamongan
+soto madura
+soto banjar
+soto padang
+coto makassar
+pallubasa
+sup konro
+bakso malang
+mie goreng
+mie rebus
+kwetiau goreng
+bihun goreng
+ifumie
+fufu
+poutine
+shawarma
+falafel
+hummus
+baba ghanoush
+tabbouleh
+fattoush
+shish taouk
+kofta
+baklava
+knafeh
+halva
+burek
+goulash
+schnitzel
+bratwurst
+sauerkraut
+pretzel
+fondue
+raclette
+rösti
+quiche
+crepe
+ratatouille
+coq au vin
+bouillabaisse
+escargot
+foie gras
+macarons
+eclair
+profiterole
+madeleine
+creme brulee
+mousse
+souffle
+tart tatin
+clafoutis
+pain au chocolat
+canelé
+financier
+palmier
+kouign amann
+brioche
+pain perdu
+croque monsieur
+croque madame
+galette
+tarte flambée
+choucroute
+cassoulet
+boeuf bourguignon
+pot-au-feu
+blanquette de veau
+hachis parmentier
+gratin dauphinois
+tartiflette
+fondue savoyarde
+fondue bourguignonne
+fondue chinoise
+fondue au chocolat
+fondue bressane
+fondue fribourgeoise
+fondue neuchâteloise
+fondue valaisanne
+fondue genevoise
+fondue de fromage
+fondue aux morilles
+fondue aux truffes
+fondue de poisson
+fondue de viande
+fondue de légumes
+fondue de fruits
+fondue de bonbons
+fondue de guimauve
+fondue de biscuits
+fondue de gateaux
+fondue de chocolat noir
+fondue de chocolat au lait
+fondue de chocolat blanc
+fondue de chocolat caramel
+fondue de chocolat praliné
+fondue de chocolat noisette
+fondue de chocolat amande
+fondue de chocolat pistache
+fondue de chocolat coco
+fondue de chocolat banane
+fondue de chocolat fraise
+fondue de chocolat framboise
+fondue de chocolat cerise
+fondue de chocolat orange
+fondue de chocolat citron
+fondue de chocolat menthe
+fondue de chocolat café
+fondue de chocolat thé
+fondue de chocolat épices
+fondue de chocolat piment
+fondue de chocolat sel
+fondue de chocolat poivre
+fondue de chocolat gingembre
+fondue de chocolat cannelle
+fondue de chocolat vanille
+fondue de chocolat miel
+fondue de chocolat sirop d'érable
+fondue de chocolat alcool
+fondue de chocolat rhum
+fondue de chocolat grand marnier
+fondue de chocolat cointreau
+fondue de chocolat amaretto
+fondue de chocolat baileys
+fondue de chocolat kahlua
+fondue de chocolat malibu
+fondue de chocolat limoncello
+fondue de chocolat grappa
+fondue de chocolat cognac
+fondue de chocolat armagnac
+fondue de chocolat calvados
+fondue de chocolat whisky
+fondue de chocolat bourbon
+fondue de chocolat porto
+fondue de chocolat sherry
+fondue de chocolat madère
+fondue de chocolat marsala
+fondue de chocolat vermouth
+fondue de chocolat campari
+fondue de chocolat aperol
+fondue de chocolat pernod
+fondue de chocolat ricard
+fondue de chocolat ouzo
+fondue de chocolat sambuca
+fondue de chocolat absinthe
+fondue de chocolat tequila
+fondue de chocolat mezcal
+fondue de chocolat gin
+fondue de chocolat vodka
+fondue de chocolat saké

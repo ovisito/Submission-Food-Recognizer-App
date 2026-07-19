@@ -1,0 +1,6 @@
+{
+  "name": "Submission Food Recognizer App",
+  "description": "Submission Food Recognizer App oleh Muhammad Aiyub. Aplikasi klasifikasi makanan cerdas berbasis Android Native menggunakan TFLite, Gemini AI, dan MealDB API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
